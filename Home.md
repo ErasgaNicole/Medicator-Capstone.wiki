@@ -10,9 +10,5 @@ Hi I Am Nicole Clemente Erasga the Main Programmer of the Medicator game. First 
 This is the sample gameplay of the game. 
 
 LINK TO DOWNLOAD THE GAME: 
-Dropbox: https://www.dropbox.com/s/tfb19a8h5dbjkai/medicator.apk?dl=0
-GDrive: https://drive.google.com/file/d/1EoAppcsmQL7HXKIFtKJEMBEuWHByb6-f/view?usp=share_link
-
-
-
-
+[Dropbox:](https://www.dropbox.com/s/tfb19a8h5dbjkai/medicator.apk?dl=0)
+[GDrive:](https://drive.google.com/file/d/1EoAppcsmQL7HXKIFtKJEMBEuWHByb6-f/view?usp=share_link)
